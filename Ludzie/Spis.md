@@ -1,0 +1,4 @@
+[[Dziecko]]
+[[Handlarz]]
+[[Rycerz]]
+[[Wieśniak]]

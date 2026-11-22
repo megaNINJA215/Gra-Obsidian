@@ -1,0 +1,2 @@
+![[Knight.png|100]]
+Rycerze początkowo nie pojawiają się często, natomiast wraz z wzrostem statusu naszego lochu staje się oni najczęstszą profesją. Mają znacznie większą szansę zarówno na przeżycie wejścia do [[Loch|lochu]] jak i na lepszej jakości pozostawiony loot po śmierci niż [[Wieśniak|wieśniacy]].

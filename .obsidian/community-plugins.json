@@ -1,5 +1,4 @@
 [
-  "obsidian-excalidraw-plugin",
   "obsidian-list-callouts",
   "callout-manager",
   "callout-menu",
@@ -10,5 +9,7 @@
   "url-into-selection",
   "obsidian-text-format",
   "obsidian-git",
-  "obsidian-kanban"
+  "obsidian-kanban",
+  "inline-callouts",
+  "obsidian-excalidraw-plugin"
 ]

@@ -1,0 +1,2 @@
+![[Trader.png|100]]
+Handlarz jest klasą pojawiającą się od czasu do czasu zamiast zwykłego podróżnika, wyróżnia się tym, że nie chce wejść do naszego [[Loch|lochu]] i zamiast tego przychodzi z nami pohandlować umożliwiając zarówno sprzedaż niepotrzebnych rzeczy jak i kupno tych potrzebnych, w szczególności [[Herbata podróżnika|herbaty podróżnika]] umożliwiającą nam osobiste wejście do lochu.
