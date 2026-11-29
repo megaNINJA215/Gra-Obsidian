@@ -1,0 +1,1 @@
+Daje szansę, że hodowane rośliny i potwory zmutują dając nam ich silniejszą wersję.

@@ -1,0 +1,3 @@
+Taką kusze będzie można wytworzyć z drewna i liny po czym postawić ją w ukrytym miejscu. Sama w sobie nie będzie się zużywać natomiast będzie trzeba ją uzupełniać strzałkami. Strzałki te będzie można wytwarzać z różnych [[Surowce|surowców]] i w zależności od wykorzystanego surowca będzie się wytwarzało albo więcej strzałek o mniejszej śmiertelności (np. drewniane) albo mniej strzałek o wyższej śmiertelności (z tytanu). Daną kuszę będzie można naładować tylko jednym rodzajem strzałek jednocześnie.
+
+Dodatkowo można by dać mechanikę rozkładania liny po naprężeniu której strzałki zostaną wystrzelone natomiast wtedy będzie szansa że ktoś tą linę zauważy i przetnie, więc będzie trzeba ją wymienić.

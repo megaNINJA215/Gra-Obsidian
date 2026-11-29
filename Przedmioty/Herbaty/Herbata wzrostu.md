@@ -1,0 +1,1 @@
+Przyśpiesza wzrost hodowanych [[Przedmioty/Herbaty/!Opis|herbat]] oraz [[Potwory/!Opis|potworów]] na [[Farma|farmie]].

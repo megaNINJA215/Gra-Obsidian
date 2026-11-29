@@ -1,0 +1,5 @@
+Tak jak pozostałe herbaty będzie się pozyskiwało poprzez ich wyhodowanie tak tutaj również można pójść w tym kierunku dla zachowania spójności, bądź dać inną metodę jej pozyskania. Moją propozycją jest pójście w trochę realizmu, w powietrzu znajdują się zarodniki grzybów, w tym drożdży, wiec gdy jakąś inną herbatę np. [[Herbata eksplozji|herbatę eksplozji]] postawi się na straganie na pare-parenaście dni to dzięki odpowiedniej temperaturze i cukrom zawartym w herbacie (po prostu możemy uznać, że kanonicznie ta herbata zawiera w sobie cukier) dochodzi do fermentacji, przez co herbata zaczyna zawierać alkohol.
+
+Gdy herbata z alkoholem pozostanie na stoisku może ona zwabić [[Pan Mietek|Pana Mietka]], będziemy mogli mu tą herbatę podarować lub też odmówić, jeśli odmówimy to Mietek będzie co jakiś czas wracać (o ile herbata nadal będzie na postawiona na stoisku, jeśli nie to nie będzie przychodził), jeśli mu tą herbatę podarujemy to będzie nam on pomagać i ponowne wystawienie herbaty na stoisko nie będzie miało żadnego efektu.
+
+Dodatkowo aby Mietek kontynuował z nami współpracę co jakiś czas będzie od nas wymagać ponownego przekazania mu tej herbaty.

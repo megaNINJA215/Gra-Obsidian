@@ -1,0 +1,1 @@
+Da graczowi mini mapkę jego lochu z zaznaczonymi interesującymi miejscami jak np. odnalezione, osłabione ściany albo zejścia na inne piętra. Mapa będzie się odkrywać wraz z progresją gracza, czyli pokój X nie będzie na niej widoczny dopóki gracz do tego pokoju nie wejdzie. 

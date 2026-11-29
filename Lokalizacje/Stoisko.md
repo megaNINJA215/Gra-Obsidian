@@ -1,4 +1,4 @@
-Jest to miejsce w którym to gracz będzie miał możliwość rozmowy z przybyłymi [[Ludzie/Spis|podróżnikami]]. Poprzez taką rozmowę gracz dowie się przydatnych informacji o przybyszu jak np. jego profesja czy doświadczenie, gdzie oba będą przekładać się na:
+Jest to miejsce w którym to gracz będzie miał możliwość rozmowy z przybyłymi [[!Spis|podróżnikami]]. Poprzez taką rozmowę gracz dowie się przydatnych informacji o przybyszu jak np. jego profesja czy doświadczenie, gdzie oba będą przekładać się na:
 1. szansę przeżycia naszego lochu (wtedy nie otrzymujemy lootu)
 2. szacunkowy czas potrzebny do śmierci osobnika bądź jego wyjścia cało 
 3. jakości lootu jaki potencjalnie możemy z niego pozyskać

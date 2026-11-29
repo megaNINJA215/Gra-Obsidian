@@ -1,0 +1,1 @@
+Zwiększa wydajność farm gracza, zarówno jeśli chodzi o prędkość wzrostu jak i ilość pozyskiwanych herbat.

@@ -1,0 +1,1 @@
+Zwiększa ilość pozyskiwanego złota, zarówno z sprzątania lochu jak i sprzedaży przedmiotów.

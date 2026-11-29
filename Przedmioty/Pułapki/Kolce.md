@@ -1,0 +1,1 @@
+Do wytworzenia w [[Piec|kowadle]] z odpowiednich [[Surowce|metali]], czym wyższy "poziom" metalu tym lepszej jakości kolce, które stają się coraz bardziej śmiertelne. 
