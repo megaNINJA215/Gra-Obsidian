@@ -11,20 +11,14 @@
             "id": "1327f28136a618ac",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "split-diff-view",
               "state": {
-                "file": "TODO.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false
-                  ]
-                }
+                "aFile": "Herbaty/Opis.md",
+                "bFile": "Herbaty/Opis.md",
+                "aRef": ""
               },
-              "icon": "lucide-trello",
-              "title": "TODO"
+              "icon": "diff",
+              "title": "Diff: Opis  (Working Tree)"
             }
           }
         ]
@@ -105,7 +99,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TODO.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -124,7 +117,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Schematy/Progress herbaty podróżnika.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -175,8 +167,19 @@
               "icon": "lucide-list",
               "title": "Konspekt"
             }
+          },
+          {
+            "id": "48e6f501a9d79485",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -199,23 +202,27 @@
   },
   "active": "1327f28136a618ac",
   "lastOpenFiles": [
-    "Schemat scen.md",
+    "Lokalizacje/Koncepty lokalizacji/mainAreaConcept.png",
+    "2026-12-02.md",
+    "Bez nazwy.canvas",
     "O czym będzie gra.md",
-    "Ludzie/Wieśniak.md",
-    "Ludzie/Spis.md",
+    "Schemat scen.md",
+    "Lokalizacje/Koncepty lokalizacji",
+    "Herbaty/Opis.md",
+    "Lokalizacje/Dwór.md",
+    "Lokalizacje/Dom.md",
+    "Herbaty/Herbata podróżnika.md",
+    "Lokalizacje/Loch.md",
+    "Lokalizacje/Stoisko.md",
     "Ludzie/Rycerz.md",
+    "Ludzie/Spis.md",
+    "Ludzie/Wieśniak.md",
     "Ludzie/Handlarz.md",
     "Ludzie/Dziecko.md",
     "Excalidraw/Progress herbaty podróżnika.md",
-    "Herbaty/Opis.md",
-    "Herbaty/Herbata podróżnika.md",
-    "Inne/Vladimir.md",
-    "Lokalizacje/Dwór.md",
-    "Lokalizacje/Dom.md",
-    "Inne/Vladimir.png",
     "TODO.md",
-    "Lokalizacje/Loch.md",
-    "Lokalizacje/Stoisko.md",
+    "Inne/Vladimir.md",
+    "Inne/Vladimir.png",
     "Excalidraw",
     "Inne/Vladimir.png.0.pdnSave",
     "Inne",
@@ -231,10 +238,8 @@
     "Assets",
     "Herbaty",
     "Ludzie",
-    "Lokalizacje",
     "Drawing 2026-11-22 02.11.10.excalidraw.md",
     "Drawing 2026-11-22 02.10.18.excalidraw.md",
-    "Bez nazwy.canvas",
     "Witaj.md"
   ]
 }
