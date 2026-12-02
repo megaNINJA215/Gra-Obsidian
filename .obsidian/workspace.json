@@ -46,7 +46,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Pliki"
+              "title": "Files"
             }
           },
           {
@@ -189,17 +189,16 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Otwórz okno szybkiego wyboru": false,
-      "graph:Otwórz podgląd grafu": false,
-      "canvas:Stwórz nową tablicę": false,
-      "daily-notes:Otwórz dzisiejszy dziennik": false,
-      "templates:Wstaw szablon": false,
-      "command-palette:Otwórz paletę poleceń": false,
-      "bases:Stwórz nową bazę danych": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
       "callout-manager:Insert Callout": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-kanban:Create new board": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "obsidian-kanban:Create new board": false
     }
   },
   "active": "54b0a9c944e5b46d",
