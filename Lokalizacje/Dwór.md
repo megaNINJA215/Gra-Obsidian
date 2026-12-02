@@ -5,10 +5,18 @@ Gracz będzie miał dodatkowo możliwość rozbudowania swojego podwórza poprze
 ![[mainAreaConcept.png]]
 
 STANOWISKA DO ULEPSZENIA (przechodzą w rozgałęzienia)
-1. Stoisko (lvl1 - lvl2 - lvl3) -> Możliwość położenia/sprzedawania większej ilości przedmiotów
-2. Magazyn (lvl1 -lvl2 - lvl3) -> Możliwość przechowywania większej ilości przedmiotów
-3. Ognisko (lvl1 -lvl2 - lvl3) -> Przyciąga więcej klientów/podróżników - zwiększa liczbę gości, którzy mogą do nas przyjść i stanąć w kolejce, sprowadzą "rzadki typ gościa?"
-4. Namiot (lvl1 -lvl2 - lvl3), możliwość umieszczenia większej ilości -> Zwiększa liczbę klientów w ciągu całego dnia - klientów stojących w kolejce
+1. Stoisko (lvl1 - lvl2 - lvl3) -> Możliwość sprzedawania większej ilości przedmiotów.
+	- Rozgałęzienie A: Zwiększa cenę sprzedaży o określony %.
+	- Rozgałęzienie B: Zwiększa % otrzymywanych napiwków?
+2. Magazyn (lvl1 -lvl2 - lvl3) -> Możliwość przechowywania większej ilości przedmiotów.
+	- Rozgałęzienie A: Przerzucenie części przedmiotów z dungeonu do magazynu.
+	- Rozgałęzienie B: 
+3. Ognisko (lvl1 -lvl2 - lvl3) -> Zwiększa % na pojawienie się rzadkiego gościa (Trzeba zrobić opis rzadkiego gościa czy coś).
+	- Rozgałęzienie A: 
+	- Rozgałęzienie B:
+4. Namiot (lvl1 -lvl2 - lvl3), możliwość umieszczenia większej ilości -> Zwiększa maksymalną liczbę miejsc w kolejce
+	- Rozgałęzienie A: Wydłuża dzień?
+	- Rozgałęzienie B:
 
 ????
 kolejka ma np. max 10 miejsc, ale jest jakiś % szansy, że ktoś przyjdzie? jakieś stanowisko zwiększać % szans na przyjście kogoś + jakiś inny % szans na "rzadkiego", "epickiego" gościa

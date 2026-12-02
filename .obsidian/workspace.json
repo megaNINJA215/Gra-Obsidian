@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "74ea05359b105740",
+        "id": "6563a64d247ac19f",
         "type": "tabs",
         "children": [
           {
-            "id": "1327f28136a618ac",
+            "id": "54b0a9c944e5b46d",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "Herbaty/Opis.md",
-                "bFile": "Herbaty/Opis.md",
-                "aRef": ""
+                "file": "Lokalizacje/Dwór.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Opis  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Dwór"
             }
           }
         ]
@@ -99,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Lokalizacje/Dwór.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Lokalizacje/Dwór.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -200,18 +202,19 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "1327f28136a618ac",
+  "active": "54b0a9c944e5b46d",
   "lastOpenFiles": [
+    "O czym będzie gra.md",
+    "Herbaty/Herbata podróżnika.md",
+    "Excalidraw/Progress herbaty podróżnika.md",
     "Lokalizacje/Koncepty lokalizacji/mainAreaConcept.png",
+    "Lokalizacje/Dwór.md",
+    "Lokalizacje/Dom.md",
     "2026-12-02.md",
     "Bez nazwy.canvas",
-    "O czym będzie gra.md",
     "Schemat scen.md",
     "Lokalizacje/Koncepty lokalizacji",
     "Herbaty/Opis.md",
-    "Lokalizacje/Dwór.md",
-    "Lokalizacje/Dom.md",
-    "Herbaty/Herbata podróżnika.md",
     "Lokalizacje/Loch.md",
     "Lokalizacje/Stoisko.md",
     "Ludzie/Rycerz.md",
@@ -219,7 +222,6 @@
     "Ludzie/Wieśniak.md",
     "Ludzie/Handlarz.md",
     "Ludzie/Dziecko.md",
-    "Excalidraw/Progress herbaty podróżnika.md",
     "TODO.md",
     "Inne/Vladimir.md",
     "Inne/Vladimir.png",
