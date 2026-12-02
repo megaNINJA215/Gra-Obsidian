@@ -1,0 +1,1 @@
+Do postawienia na dworze. Zwiększa bazową [[Reputacja|reputację]] i zmienia rodzaj reputacji ku częstszemu pojawianiu się kupców. Czym wyższy poziom tym większa skuteczność.

@@ -1,0 +1,1 @@
+Ta rzadka herbata ożywia niektóre rzeczy nieumarłe, w ten sposób można ożywić zwłoki znalezione w [[Loch|lochu]] aby powstały żywe [[Szkielet|szkielety]] lub pozwoli ożywić w podobny sposób [[Golem|golema]].

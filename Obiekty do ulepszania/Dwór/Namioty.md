@@ -1,0 +1,1 @@
+Do postawienia na dworze. Zwiększa bazową [[Reputacja|reputację]] i zmienia rodzaj reputacji na bardziej rycerski (nie mam pojęcia jak to inaczej nazwać/określić). Czym wyższy poziom tym większa skuteczność.

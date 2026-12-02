@@ -1,0 +1,1 @@
+Zwiększa szansę na pojawienie się bardziej doświadczonych w boju osób, głównie rycerzy.

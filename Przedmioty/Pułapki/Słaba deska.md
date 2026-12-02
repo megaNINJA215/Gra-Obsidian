@@ -1,0 +1,3 @@
+Do wytworzenia z drewna. Czasami w lochu może pojawić się przepaść/dziura na którą trzeba będzie dać deskę aby móc przejść (dotyczy zarówno graczy jak i odwiedzających), natomiast gracz będzie miał możliwość nadpiłowania deski w [[Piec|kowadle]], przez co ludzie myśląc że jest to zwykła kładka do przejścia będą spadać. 
+
+Śmiertelność będzie wynosić 100% ale będzie jednorazowe, gracz nie będzie miał możliwości przejścia po niej (chyba że zaimplementujemy jakąś mechanikę umierania?) więc w ten sposób będzie odcinać możliwość wejścia do pewnej części lochu.

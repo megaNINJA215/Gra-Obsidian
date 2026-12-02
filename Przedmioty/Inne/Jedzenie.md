@@ -1,0 +1,1 @@
+Do znalezienia przy zwłokach lub do kupienia od handlarza, będzie można nim karmić [[Pimpek|Pimpka]] lub [[Potwory/!Opis|potwory]].

@@ -1,0 +1,1 @@
+Tego potwora również nie będzie się dało wyhodować, byłby to po prostu ożywiony szkielet z ludzkich zwłok za pomocą [[Herbata życia|herbaty życia]]. Po śmierci takiego szkieleta by pozostała tylko kupka skruszonych kości z którą nie można zrobić nic oprócz posprzątania.

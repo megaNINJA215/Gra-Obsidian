@@ -1,0 +1,1 @@
+Zwiększa prędkość gracza w [[Loch|lochu]].

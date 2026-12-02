@@ -1,0 +1,3 @@
+Do postawienia na dworze. Zwiększa bazową [[Reputacja|reputację]] i zmienia rodzaj reputacji na bardziej dziecięcą (nie mam pojęcia jak to inaczej nazwać/określić). Czym wyższy poziom tym większa skuteczność.
+
+W przeciwieństwie do pozostałych elementów jego skuteczność nie będzie cały czas uruchomiona lecz zależna od tego czy [[Pimpek|piesek]] się tam znajduje czy nie, z czego to gracz będzie o tym decydować.

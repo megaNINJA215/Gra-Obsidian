@@ -1,0 +1,1 @@
+Zwiększa szansę na loot lepszej jakości
