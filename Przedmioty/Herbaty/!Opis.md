@@ -2,12 +2,9 @@ W naszej grze herbaty będą pełnić funkcję magicznych eliksirów dających p
 > [!todo]
 > gdzie będzie można je przyrządzić? póki co jedyny mój pomysł to w piecu, bo będzie można tam podgrzać wodę, ale trochę dziwnie przyrządzać herbatę w tym samym miejscu gdzie się metale przetapia 
 ## Spis
-[[Herbata alkoholowa]]
 [[Herbata eksplozji]]
 [[Herbata podróżnika]]
 [[Herbata prędkości]]
-[[Herbata wzrostu]]
-[[Herbata życia]]
 
 > [!TODO]
 > powymyślać więcej herbat

@@ -1,0 +1,1 @@
+Pozwala na wgląd do statystyk postaci. Zamiast musieć sugerować się po dialogach, gracz będzie miał również wyświetlone faktycznie statystyki postaci. Ale zamiast bezpośredniej informacji typu "szansa przeżycia: 89%" będzie np. "szansa przeżycia: wysoka", gdzie to "wysoka" może oznaczać cokolwiek z przedziału np. od 75% do 100%

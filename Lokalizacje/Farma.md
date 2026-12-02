@@ -1,4 +1,4 @@
-Farma będzie miejscem za naszym domem, gdzie gracz będzie miał możliwość hodowania własnych [[Przedmioty/Herbaty/!Opis|herbat]] oraz [[Potwory/!Opis|potworów]].
+Farma będzie miejscem za naszym domem, gdzie gracz będzie miał możliwość hodowania własnych [[Przedmioty/Herbaty/!Opis|herbat]] oraz [[!! Niezatwierdzone Pomysły/Potwory/!Opis|potworów]].
 
 Domyślnie na farmie nie będzie znajdowało się nic, natomiast gracz będzie miał możliwość w wyznaczonych miejscach kupić plantację herbat lub zagrodę do hodowania i zajmowania się potworami.
 

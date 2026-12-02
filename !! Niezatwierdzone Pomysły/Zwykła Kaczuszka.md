@@ -1,4 +1,4 @@
-Gdy [[Pimpek]] zauważy, że zbieramy kaczuszki (czyli przynajmniej jedna będzie musiała już się znajdować na [[Stoisko|stoisku]]) będzie chciał nam pomóc i wyruszy na poszukiwanie. W efekcie zniknie on na kilka dni po czym wróci do nas z zwykłą kaczuszką.
+Gdy [[Pimpek]] zauważy, że zbieramy kaczuszki (czyli przynajmniej jedna będzie musiała już się znajdować na [[Lokalizacje/Stoisko|stoisku]]) będzie chciał nam pomóc i wyruszy na poszukiwanie. W efekcie zniknie on na kilka dni po czym wróci do nas z zwykłą kaczuszką.
 
 Niestety zwykła kaczuszka nie ma żadnych efektów specjalnych, więc posiadanie jej wystawionej na stoisku nic nam nie daje.
 
