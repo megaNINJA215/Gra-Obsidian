@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "74ea05359b105740",
+        "id": "0f579a1a67144836",
         "type": "tabs",
         "children": [
           {
-            "id": "1327f28136a618ac",
+            "id": "5d4e53962e008af7",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "Herbaty/Opis.md",
-                "bFile": "Herbaty/Opis.md",
-                "aRef": ""
+                "file": "O czym będzie gra.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Opis  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "O czym będzie gra"
             }
           }
         ]
@@ -99,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "O czym będzie gra.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Schematy/Progress herbaty podróżnika.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -169,7 +171,19 @@
             }
           },
           {
-            "id": "48e6f501a9d79485",
+            "id": "645290dbe17af5db",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Schematy/Progress herbaty podróżnika.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Przypisy"
+            }
+          },
+          {
+            "id": "461c236845efee01",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -179,7 +193,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -187,6 +201,9 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "callout-manager:Insert Callout": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-kanban:Create new board": false,
       "switcher:Otwórz okno szybkiego wyboru": false,
       "graph:Otwórz podgląd grafu": false,
       "canvas:Stwórz nową tablicę": false,
@@ -194,52 +211,56 @@
       "templates:Wstaw szablon": false,
       "command-palette:Otwórz paletę poleceń": false,
       "bases:Stwórz nową bazę danych": false,
-      "callout-manager:Insert Callout": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-kanban:Create new board": false,
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "1327f28136a618ac",
+  "active": "5d4e53962e008af7",
   "lastOpenFiles": [
     "Lokalizacje/Koncepty lokalizacji/mainAreaConcept.png",
-    "2026-12-02.md",
-    "Bez nazwy.canvas",
-    "O czym będzie gra.md",
-    "Schemat scen.md",
-    "Lokalizacje/Koncepty lokalizacji",
-    "Herbaty/Opis.md",
-    "Lokalizacje/Dwór.md",
-    "Lokalizacje/Dom.md",
-    "Herbaty/Herbata podróżnika.md",
-    "Lokalizacje/Loch.md",
-    "Lokalizacje/Stoisko.md",
-    "Ludzie/Rycerz.md",
-    "Ludzie/Spis.md",
+    "Potwory/Pan Mietek.md",
     "Ludzie/Wieśniak.md",
+    "Ludzie/Spis.md",
+    "Ludzie/Rycerz.md",
     "Ludzie/Handlarz.md",
     "Ludzie/Dziecko.md",
-    "Excalidraw/Progress herbaty podróżnika.md",
-    "TODO.md",
-    "Inne/Vladimir.md",
-    "Inne/Vladimir.png",
-    "Excalidraw",
-    "Inne/Vladimir.png.0.pdnSave",
-    "Inne",
-    "Przedmioty/TODO.md",
-    "Przedmioty",
-    "Bez nazwy.md",
+    "Herbaty/Opis.md",
+    "Herbaty/Herbata podróżnika.md",
     "Assets/Ludzie/Trader.png",
     "Assets/Ludzie/Peasant.png",
     "Assets/Ludzie/Knight.png",
     "Assets/Ludzie/GuGuGaGa.png",
-    "Assets/Ludzie",
-    "Assets/Nowy folder",
-    "Assets",
-    "Herbaty",
+    "Przedmioty/Pułapki/!Opis.md",
+    "Przedmioty/Pułapki/Kolce.md",
+    "Przedmioty/Pułapki/Kusza lub ukryte strzałki.md",
+    "Przedmioty/Pułapki/Słaba deska.md",
+    "Przedmioty/Kaczuszki/!Opis.md",
+    "Przedmioty/Kaczuszki/Kaczuszka farmer.md",
+    "Przedmioty/Kaczuszki/Kaczuszka wojownik.md",
+    "Przedmioty/Kaczuszki/Zmutowana Kaczuszka.md",
+    "Przedmioty/Kaczuszki/Kaczuszka odkrywca.md",
+    "Przedmioty/Kaczuszki/Kaczuszka szczęścia.md",
+    "Przedmioty/Kaczuszki/Zwykła Kaczuszka.md",
+    "Przedmioty/Kaczuszki/Złota Kaczuszka.md",
+    "Przedmioty/Herbaty/!Opis.md",
+    "Przedmioty/Herbaty/Herbata alkoholowa.md",
+    "Przedmioty/Herbaty/Herbata eksplozji.md",
+    "Przedmioty/Herbaty/Herbata podróżnika.md",
+    "Przedmioty/Herbaty/Herbata prędkości.md",
+    "Obiekty do ulepszania/Dom",
+    "Obiekty do ulepszania/Dwór",
+    "Przedmioty/Inne",
+    "Assets/Przybysze/Trader.png",
+    "Assets/Przybysze/Pimpek_z_kaczuszką.png",
+    "Assets/Przybysze/Peasant.png",
+    "Assets/Przybysze/Knight.png",
+    "Assets/Przybysze/GuGuGaGa.png",
+    "Assets/Przybysze",
     "Ludzie",
-    "Drawing 2026-11-22 02.11.10.excalidraw.md",
-    "Drawing 2026-11-22 02.10.18.excalidraw.md",
-    "Witaj.md"
+    "Lokalizacje/Koncepty lokalizacji",
+    "Herbaty",
+    "Assets/Ludzie",
+    "Przedmioty/Surowce",
+    "Mechaniki",
+    "Bez nazwy.canvas"
   ]
 }
