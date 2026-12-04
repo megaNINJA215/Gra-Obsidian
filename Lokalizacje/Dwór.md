@@ -5,13 +5,3 @@ Gracz będzie miał dodatkowo możliwość rozbudowania swojego podwórza poprze
 ![[mainAreaConcept.png]]
 
 
-
-
-
-<font color="#7f7f7f">(podczas reorganizacji plików nie wiem gdzie to dać więc zostawiam tutaj, róbta z tym co chceta)</font>
-
-????
-kolejka ma np. max 10 miejsc, ale jest jakiś % szansy, że ktoś przyjdzie? jakieś stanowisko zwiększać % szans na przyjście kogoś + jakiś inny % szans na "rzadkiego", "epickiego" gościa
-
-stanowisko zwiększające ilość miejsc w kolejce + stanowisko zwiększające % szans na pojawienie się kogoś + stanowisko zwiększające % szans na jakiegoś "rzadkiego" gościa
-
